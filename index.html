@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Roasted Roots Café</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400;700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav>
+        <div class="nav-logo">Roasted <span>Roots</span></div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#" onclick="showPage('home')">Home</a></li>
+            <li><a href="#" onclick="showPage('about')">About</a></li>
+            <li><a href="#" onclick="showPage('menu')">Menu</a></li>
+            <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" onclick="toggleMenu()" aria-label="Toggle menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ===== HOME ===== -->
+    <section id="home" class="active">
+        <div class="hero-bg-pattern"></div>
+        <div class="hero-content">
+            <div class="hero-badge">Est. 2020 · Brewed with Love</div>
+            <h1 class="hero-title">Where Every Sip<br>Tells a <em>Story</em></h1>
+            <p class="hero-sub">A cozy corner for students, workers, and families to enjoy freshly brewed coffee,
+                wholesome meals, and warm moments.</p>
+            <div class="hero-btns">
+                <button class="btn-primary" onclick="showPage('menu')">View Our Menu</button>
+                <button class="btn-outline" onclick="showPage('contact')">Find Us</button>
+            </div>
+        </div>
+
+        <div class="popular-section">
+            <p class="section-label">Customer Favorites</p>
+            <h2 class="section-title">Popular Items</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-img">☕</div>
+                    <div class="card-body">
+                        <h3>Signature Latte</h3>
+                        <p>Rich espresso with velvety steamed milk and a hint of caramel.</p>
+                        <span class="card-price">$4.50</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">🥐</div>
+                    <div class="card-body">
+                        <h3>Butter Croissant</h3>
+                        <p>Flaky, golden, buttery — baked fresh every morning.</p>
+                        <span class="card-price">$3.25</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">🥗</div>
+                    <div class="card-body">
+                        <h3>Garden Salad Bowl</h3>
+                        <p>Crisp greens, cherry tomatoes, cucumber with lemon dressing.</p>
+                        <span class="card-price">$7.50</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <div class="card-img">🍰</div>
+                    <div class="card-body">
+                        <h3>Chocolate Cake</h3>
+                        <p>Moist layered chocolate cake with ganache frosting.</p>
+                        <span class="card-price">$5.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-logo">Roasted Roots Café</div>
+            <ul class="footer-links">
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="showPage('about')">About</a></li>
+                <li><a href="#" onclick="showPage('menu')">Menu</a></li>
+                <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+            </ul>
+            <div class="footer-social">
+                <a class="social-btn" href="#" title="Facebook">f</a>
+                <a class="social-btn" href="#" title="Instagram">📷</a>
+                <a class="social-btn" href="#" title="Twitter">𝕏</a>
+            </div>
+            <p>© 2025 Roasted Roots Café. All rights reserved.</p>
+        </footer>
+    </section>
+
+    <!-- ===== ABOUT ===== -->
+    <section id="about">
+        <div class="about-hero">
+            <h1>Our Story</h1>
+            <p>A café born from passion, community, and really great coffee.</p>
+        </div>
+
+        <div class="about-story">
+            <div class="text">
+                <h2>How It All Began</h2>
+                <p>Roasted Roots Café started in 2020 with one simple goal — to create a space where people could slow
+                    down, connect, and enjoy great food and coffee in a warm, welcoming atmosphere.</p>
+                <p>From a small corner space in the city, we've grown into a beloved neighborhood café — but our heart
+                    remains the same: handcrafted drinks, fresh ingredients, and a team that genuinely cares.</p>
+                <p>Whether you're a student needing a quiet study spot, a professional on a lunch break, or a family out
+                    for a weekend treat — Roasted Roots is your place.</p>
+            </div>
+            <div class="about-illustration">☕</div>
+        </div>
+
+        <div class="values-section">
+            <p class="section-label">What We Stand For</p>
+            <h2 class="section-title" style="margin-bottom:2.5rem;">Our Values</h2>
+            <div class="values-grid">
+                <div class="value-item">
+                    <div class="value-icon">🌱</div>
+                    <h3>Freshness</h3>
+                    <p>We use fresh, locally sourced ingredients in everything we make.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">🤝</div>
+                    <h3>Community</h3>
+                    <p>We believe a café should be the heart of the neighborhood.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">💚</div>
+                    <h3>Sustainability</h3>
+                    <p>Eco-friendly packaging and mindful practices in all we do.</p>
+                </div>
+                <div class="value-item">
+                    <div class="value-icon">⭐</div>
+                    <h3>Quality</h3>
+                    <p>No shortcuts. Every cup and every dish is crafted with care.</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-logo">Roasted Roots Café</div>
+            <ul class="footer-links">
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="showPage('about')">About</a></li>
+                <li><a href="#" onclick="showPage('menu')">Menu</a></li>
+                <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+            </ul>
+            <div class="footer-social">
+                <a class="social-btn" href="#" title="Facebook">f</a>
+                <a class="social-btn" href="#" title="Instagram">📷</a>
+                <a class="social-btn" href="#" title="Twitter">𝕏</a>
+            </div>
+            <p>© 2025 Roasted Roots Café. All rights reserved.</p>
+        </footer>
+    </section>
+
+    <!-- ===== MENU ===== -->
+    <section id="menu">
+        <div class="menu-hero">
+            <h1>Our Menu</h1>
+            <p>Freshly made with love — breakfast, lunch, drinks & more.</p>
+        </div>
+
+        <div class="menu-tabs">
+            <button class="tab-btn active" onclick="showTab('breakfast', this)">🍳 Breakfast</button>
+            <button class="tab-btn" onclick="showTab('lunch', this)">🥙 Lunch</button>
+            <button class="tab-btn" onclick="showTab('drinks', this)">☕ Drinks</button>
+            <button class="tab-btn" onclick="showTab('desserts', this)">🍰 Desserts</button>
+        </div>
+
+        <div class="menu-content">
+
+            <div class="menu-category active" id="breakfast">
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🥚</span>
+                        <div class="menu-item-info">
+                            <h4>Classic Eggs & Toast</h4>
+                            <p>Two eggs any style with buttered toast and side salad</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$6.50</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🥐</span>
+                        <div class="menu-item-info">
+                            <h4>Butter Croissant</h4>
+                            <p>Freshly baked flaky croissant, served warm</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$3.25</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🥞</span>
+                        <div class="menu-item-info">
+                            <h4>Fluffy Pancakes</h4>
+                            <p>Stack of 3 pancakes with maple syrup and fresh berries</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$7.00</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🫙</span>
+                        <div class="menu-item-info">
+                            <h4>Overnight Oats</h4>
+                            <p>Creamy oats with honey, almonds, and seasonal fruit</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$5.50</span>
+                </div>
+            </div>
+
+            <div class="menu-category" id="lunch">
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🥗</span>
+                        <div class="menu-item-info">
+                            <h4>Garden Salad Bowl</h4>
+                            <p>Fresh greens, tomatoes, cucumber, feta with lemon dressing</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$7.50</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🥙</span>
+                        <div class="menu-item-info">
+                            <h4>Grilled Veggie Wrap</h4>
+                            <p>Roasted vegetables, hummus, greens in a whole wheat wrap</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$8.00</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🍲</span>
+                        <div class="menu-item-info">
+                            <h4>Soup of the Day</h4>
+                            <p>Homemade seasonal soup served with crusty bread</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$6.00</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🥪</span>
+                        <div class="menu-item-info">
+                            <h4>Club Sandwich</h4>
+                            <p>Triple-layered sandwich with chicken, bacon, and avocado</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$9.50</span>
+                </div>
+            </div>
+
+            <div class="menu-category" id="drinks">
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">☕</span>
+                        <div class="menu-item-info">
+                            <h4>Signature Latte</h4>
+                            <p>Double espresso with silky steamed milk and caramel swirl</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$4.50</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🍵</span>
+                        <div class="menu-item-info">
+                            <h4>Matcha Latte</h4>
+                            <p>Ceremonial grade matcha with oat milk</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$5.00</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🍊</span>
+                        <div class="menu-item-info">
+                            <h4>Fresh Orange Juice</h4>
+                            <p>Freshly squeezed, served chilled</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$4.00</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🥤</span>
+                        <div class="menu-item-info">
+                            <h4>Iced Americano</h4>
+                            <p>Bold espresso over ice — refreshing and strong</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$3.75</span>
+                </div>
+            </div>
+
+            <div class="menu-category" id="desserts">
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🍰</span>
+                        <div class="menu-item-info">
+                            <h4>Chocolate Layer Cake</h4>
+                            <p>Rich chocolate cake with dark ganache and cream</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$5.00</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🧁</span>
+                        <div class="menu-item-info">
+                            <h4>Vanilla Cupcake</h4>
+                            <p>Soft vanilla sponge with fluffy buttercream frosting</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$3.50</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🍮</span>
+                        <div class="menu-item-info">
+                            <h4>Crème Brûlée</h4>
+                            <p>Classic French custard with a crisp caramelized sugar top</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$6.50</span>
+                </div>
+                <div class="menu-item">
+                    <div class="menu-item-left">
+                        <span class="menu-item-emoji">🍪</span>
+                        <div class="menu-item-info">
+                            <h4>Cookies (3pcs)</h4>
+                            <p>Freshly baked chocolate chip or oatmeal raisin cookies</p>
+                        </div>
+                    </div>
+                    <span class="menu-item-price">$2.75</span>
+                </div>
+            </div>
+
+        </div>
+
+        <footer>
+            <div class="footer-logo">Roasted Roots Café</div>
+            <ul class="footer-links">
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="showPage('about')">About</a></li>
+                <li><a href="#" onclick="showPage('menu')">Menu</a></li>
+                <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+            </ul>
+            <div class="footer-social">
+                <a class="social-btn" href="#" title="Facebook">f</a>
+                <a class="social-btn" href="#" title="Instagram">📷</a>
+                <a class="social-btn" href="#" title="Twitter">𝕏</a>
+            </div>
+            <p>© 2025 Roasted Roots Café. All rights reserved.</p>
+        </footer>
+    </section>
+
+    <!-- ===== CONTACT ===== -->
+    <section id="contact">
+        <div class="contact-hero">
+            <h1>Get In Touch</h1>
+            <p>We'd love to hear from you. Come visit or drop us a message!</p>
+        </div>
+
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h2>Find Us</h2>
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div>
+                        <h4>Address</h4>
+                        <p>123 Coffee Lane, Downtown<br>City Center, CA 90210</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+1 (555) 123-4567</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div>
+                        <h4>Email</h4>
+                        <p>hello@roastedroots.com</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">🕐</div>
+                    <div>
+                        <h4>Hours</h4>
+                        <p>Mon–Fri: 7:00 AM – 8:00 PM<br>Sat–Sun: 8:00 AM – 9:00 PM</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a class="social-btn" href="#" title="Facebook">f</a>
+                    <a class="social-btn" href="#" title="Instagram">📷</a>
+                    <a class="social-btn" href="#" title="Twitter">𝕏</a>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h2>Send a Message</h2>
+                <form id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label>Your Name</label>
+                        <input type="text" placeholder="John Doe" required />
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="john@example.com" required />
+                    </div>
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <select>
+                            <option>General Inquiry</option>
+                            <option>Reservation</option>
+                            <option>Feedback</option>
+                            <option>Catering</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Write your message here..."></textarea>
+                    </div>
+                    <button type="submit" class="form-submit">Send Message</button>
+                </form>
+                <div class="form-success" id="formSuccess">
+                    <div class="checkmark">✅</div>
+                    <p>Thank you! Your message has been sent.<br>We'll get back to you soon.</p>
+                </div>
+            </div>
+        </div>
+
+        <footer>
+            <div class="footer-logo">Roasted Roots Café</div>
+            <ul class="footer-links">
+                <li><a href="#" onclick="showPage('home')">Home</a></li>
+                <li><a href="#" onclick="showPage('about')">About</a></li>
+                <li><a href="#" onclick="showPage('menu')">Menu</a></li>
+                <li><a href="#" onclick="showPage('contact')">Contact</a></li>
+            </ul>
+            <div class="footer-social">
+                <a class="social-btn" href="#" title="Facebook">f</a>
+                <a class="social-btn" href="#" title="Instagram">📷</a>
+                <a class="social-btn" href="#" title="Twitter">𝕏</a>
+            </div>
+            <p>© 2025 Roasted Roots Café. All rights reserved.</p>
+        </footer>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
